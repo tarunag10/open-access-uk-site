@@ -4,7 +4,7 @@ test('tool cards expose launch and GitHub links', async ({ page }) => {
   await page.goto('/');
   for (const name of [
     'Letter generator',
-    'Accessible forms',
+    'Accessible Public Forms',
     'Public service directory',
     'Legal templates',
     'Design system'
