@@ -5,7 +5,15 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "build": "node scripts/build-static.mjs && node scripts/check-static.mjs"
+    "build": "node scripts/build-static.mjs && node scripts/check-static.mjs",
+    "test:e2e": "playwright test tests/e2e",
+    "test:a11y": "playwright test tests/a11y"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.45.0",
+    "http-server": "^14.1.1",
+    "jsdom": "^26.1.0"
   },
   "license": "MIT"
 }

@@ -803,3 +803,21 @@ initTheme('#theme-toggle');
 initPrivacyCentre('#privacy-centre');
 initCommandPalette({ root: document });
 initContinue('#continue');
+
+const { clearKnownStorage, describeStorageRegistry } =
+  __m7__Users_tarunagarwal_Documents_1_App_Developement_Tarun_Open_Access_UK_shared_privacy_local_storage_mjs;
+const { resolveInitialTheme, nextTheme } =
+  __m1__Users_tarunagarwal_Documents_1_App_Developement_Tarun_Open_Access_UK_shared_theme_index_mjs;
+const { searchSuite } =
+  __m9__Users_tarunagarwal_Documents_1_App_Developement_Tarun_Open_Access_UK_shared_search_index_mjs;
+
+export {
+  clearKnownStorage,
+  describeStorageRegistry,
+  nextTheme,
+  renderWorkflow,
+  resolveInitialTheme,
+  searchSuite,
+  selectAdjacentWorkflow,
+  workflows
+};
