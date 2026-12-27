@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open Access UK suite
+    url: https://github.com/tarunag10/open-access-uk
+    about: Report tool-specific bugs in the tool's folder or repository.
