@@ -1,17 +1,26 @@
 {
   "name": "openaccessuk",
   "version": "0.1.0",
+  "description": "Open Access UK umbrella site: local-first open-source tools for fairer public services.",
   "private": false,
   "type": "module",
+  "homepage": "https://openaccessuk.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tarunag10/open-access-uk-site"
+  },
   "scripts": {
     "test": "node --test",
-    "build": "node scripts/build-static.mjs && node scripts/check-static.mjs",
+    "build": "node scripts/sync-bundle.mjs --check && node scripts/build-static.mjs && node scripts/check-static.mjs",
+    "lint": "html-validate index.html && node scripts/sync-bundle.mjs --check",
+    "evals": "node evals/run-evals.mjs",
     "test:e2e": "playwright test tests/e2e",
     "test:a11y": "playwright test tests/a11y"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
     "@playwright/test": "^1.45.0",
+    "html-validate": "^11.30.0",
     "http-server": "^14.1.1",
     "jsdom": "^26.1.0"
   },
