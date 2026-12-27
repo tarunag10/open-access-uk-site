@@ -41,11 +41,16 @@ test('gtm page links all public GitHub repos', () => {
     'accessible-forms',
     'public-service-directory',
     'legal-templates',
-    'design-system',
-    'foi-tracker',
-    'case-builder'
+    'design-system'
   ]) {
     assert.match(html, new RegExp(`https://github\\.com/tarunag10/${slug}`));
+  }
+  // foi-tracker and case-builder live in the open-access-uk monorepo folders.
+  for (const folder of ['foi-tracker', 'case-builder']) {
+    assert.match(
+      html,
+      new RegExp(`https://github\\.com/tarunag10/open-access-uk/tree/main/${folder}`)
+    );
   }
 });
 
@@ -56,7 +61,7 @@ test('gtm page links each live mini-product page', () => {
     'https://public-service-directory.vercel.app',
     'https://legal-templates-seven.vercel.app',
     'https://design-system-two-delta.vercel.app',
-    'https://foi-tracker.vercel.app',
+    'https://github.com/tarunag10/open-access-uk/tree/main/foi-tracker',
     'https://case-builder.vercel.app'
   ]) {
     assert.ok(html.includes(url), `missing ${url}`);

@@ -1,4 +1,6 @@
 import { storageRegistry, clearKnownStorage } from '../../shared/privacy/local-storage.mjs';
+import { LOCAL_DATA_CHANGED_EVENT } from './events.js';
+import { emit } from './dom.js';
 
 function readPresence(key) {
   try {
@@ -13,11 +15,34 @@ export function initPrivacyCentre(mountSelector = '#privacy-centre') {
   const mount = document.querySelector(mountSelector);
   if (!mount) return;
 
+  // Status lives outside render() so the confirmation survives the re-render.
+  const status = document.createElement('p');
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+
+  const heading = document.createElement('h3');
+  heading.textContent = 'Local data in this browser';
+
+  const list = document.createElement('ul');
+  list.className = 'privacy-list';
+  list.setAttribute('aria-label', 'Local data stored in this browser');
+
+  const clearAll = document.createElement('button');
+  clearAll.type = 'button';
+  clearAll.className = 'secondary';
+  clearAll.textContent = 'Clear all local data';
+  clearAll.addEventListener('click', () => {
+    const result = clearKnownStorage(window.localStorage);
+    render();
+    status.textContent = result.failed.length
+      ? `Cleared ${result.cleared.length} of ${storageRegistry.length} known local data items.`
+      : 'Cleared all known local data from this browser.';
+    emit(document, LOCAL_DATA_CHANGED_EVENT);
+    clearAll.focus();
+  });
+
   function render() {
-    const list = document.createElement('ul');
-    list.className = 'privacy-list';
-    list.setAttribute('aria-label', 'Local data stored in this browser');
-    for (const item of storageRegistry) {
+    const items = storageRegistry.map((item) => {
       const size = readPresence(item.key);
       const li = document.createElement('li');
       li.className = 'privacy-item';
@@ -29,21 +54,10 @@ export function initPrivacyCentre(mountSelector = '#privacy-centre') {
           ? `${item.contains} — nothing stored.`
           : `${item.contains} — ${size} characters stored.`;
       li.append(title, detail);
-      list.append(li);
-    }
-    const clearAll = document.createElement('button');
-    clearAll.type = 'button';
-    clearAll.className = 'secondary';
-    clearAll.textContent = 'Clear all local data';
-    clearAll.addEventListener('click', () => {
-      clearKnownStorage(window.localStorage);
-      render();
-      status.textContent = 'Cleared all known local data from this browser.';
+      return li;
     });
-    const status = document.createElement('p');
-    status.setAttribute('role', 'status');
-    status.setAttribute('aria-live', 'polite');
-    mount.replaceChildren(list, clearAll, status);
+    list.replaceChildren(...items);
+    if (!list.isConnected) mount.replaceChildren(heading, list, clearAll, status);
   }
 
   render();
