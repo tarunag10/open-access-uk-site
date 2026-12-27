@@ -45,12 +45,17 @@ for (const slug of [
   'accessible-forms',
   'public-service-directory',
   'legal-templates',
-  'design-system',
-  'foi-tracker',
-  'case-builder'
+  'design-system'
 ]) {
   if (!html.includes(`https://github.com/tarunag10/${slug}`)) {
     throw new Error(`Missing GitHub link: ${slug}`);
+  }
+}
+
+// foi-tracker and case-builder live in the open-access-uk monorepo.
+for (const folder of ['foi-tracker', 'case-builder']) {
+  if (!html.includes(`https://github.com/tarunag10/open-access-uk/tree/main/${folder}`)) {
+    throw new Error(`Missing monorepo link: ${folder}`);
   }
 }
 

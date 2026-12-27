@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement for citizens using the toolkit
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: Describe the public-service journey and where people get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility and privacy impact
+      description: Keyboard reachability, screen-reader announcements, local-only data (no accounts or analytics).
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints
+      options:
+        - label: Keeps the site static and no-backend
+        - label: Works without sharing personal data

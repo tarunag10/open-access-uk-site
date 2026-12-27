@@ -15,3 +15,12 @@ export function setPressed(buttons, activeKey) {
 export function setStatus(node, message) {
   if (node) node.textContent = message;
 }
+
+// Dispatch a CustomEvent using the node's own window so jsdom tests and
+// browsers both see an event instance from the right realm.
+export function emit(node, type) {
+  const view = node?.ownerDocument?.defaultView || node?.defaultView || globalThis.window;
+  const EventCtor = view?.CustomEvent || view?.Event;
+  if (!node || !EventCtor) return;
+  node.dispatchEvent(new EventCtor(type));
+}
