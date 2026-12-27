@@ -1,29 +1,171 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
     <meta
       name="description"
       content="Open Access UK is a local-first open-source toolkit for letters, access requests, complaints, evidence, deadlines, and public-service routes."
     />
     <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Open Access UK" />
+    <meta property="og:locale" content="en_GB" />
     <meta property="og:title" content="Open Access UK" />
     <meta property="og:description" content="Local-first public-service tools that stay on your side." />
     <meta property="og:url" content="https://openaccessuk.vercel.app/" />
-    <meta property="og:image" content="assets/open-access-uk-gtm-concept.png" />
+    <meta
+      property="og:image"
+      content="https://openaccessuk.vercel.app/assets/open-access-uk-gtm-concept.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1536" />
+    <meta property="og:image:height" content="1024" />
+    <meta
+      property="og:image:alt"
+      content="Open Access UK product concept showing connected toolkit panels"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Open Access UK" />
     <meta name="twitter:description" content="Local-first public-service tools that stay on your side." />
+    <meta
+      name="twitter:image"
+      content="https://openaccessuk.vercel.app/assets/open-access-uk-gtm-concept.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Open Access UK product concept showing connected toolkit panels"
+    />
     <title>Open Access UK | Public-service tools that stay on your side</title>
     <link rel="canonical" href="https://openaccessuk.vercel.app/" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23030810'/%3E%3Cpath d='M16 4l9 4v7c0 6-4 10-9 13-5-3-9-7-9-13V8l9-4z' fill='%23005bea'/%3E%3Cpath d='M16 8l5 2.3v4.2c0 3.7-2.1 6.2-5 8-2.9-1.8-5-4.3-5-8v-4.2L16 8z' fill='white'/%3E%3C/svg%3E"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://openaccessuk.vercel.app/#website",
+            "url": "https://openaccessuk.vercel.app/",
+            "name": "Open Access UK",
+            "description": "Local-first open-source toolkit for letters, access requests, complaints, evidence, deadlines, and public-service routes.",
+            "inLanguage": "en-GB",
+            "publisher": {
+              "@id": "https://openaccessuk.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://openaccessuk.vercel.app/#organization",
+            "name": "Open Access UK",
+            "url": "https://openaccessuk.vercel.app/",
+            "sameAs": ["https://github.com/tarunag10/open-access-uk"]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://openaccessuk.vercel.app/#toolkit",
+            "name": "Open Access UK toolkit",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": 7,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Public-Service Letter Generator",
+                  "url": "https://letter-generator-psi.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Accessible Public Forms",
+                  "url": "https://accessible-forms-two.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Public Service Directory",
+                  "url": "https://public-service-directory.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Legal Templates UK",
+                  "url": "https://legal-templates-seven.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Open Access Design System",
+                  "url": "https://design-system-two-delta.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "FOI Response Tracker",
+                  "url": "https://github.com/tarunag10/open-access-uk/tree/main/foi-tracker",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Case Builder",
+                  "url": "https://case-builder.vercel.app/",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Any",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -51,12 +193,13 @@
         class="theme-toggle"
         type="button"
         aria-haspopup="dialog"
+        aria-expanded="false"
         aria-controls="command-palette"
       >
         Search (⌘K)
       </button>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
-        Theme
+        Dark theme
       </button>
     </header>
 
@@ -66,19 +209,23 @@
         class="command-palette"
         role="dialog"
         aria-modal="true"
-        aria-label="Search the suite"
+        aria-labelledby="command-palette-title"
         hidden
       >
-        <label for="command-input">Search tools and workflows</label>
+        <div class="command-palette-head">
+          <label id="command-palette-title" for="command-input">Search tools and workflows</label>
+          <button id="command-close" class="command-close" type="button">Close</button>
+        </div>
         <input
           id="command-input"
           type="text"
           role="combobox"
-          aria-expanded="true"
+          aria-expanded="false"
           aria-controls="command-results"
           aria-autocomplete="list"
           autocomplete="off"
         />
+        <p id="command-status" class="command-status" role="status" aria-live="polite"></p>
         <ul id="command-results" role="listbox" aria-label="Search results"></ul>
       </div>
       <section
@@ -95,7 +242,7 @@
             letters and access requests, handle complaints, track deadlines, organise evidence, and
             find the right route without giving up control of your data.
           </p>
-          <div class="hero-actions" aria-label="Primary actions">
+          <div class="hero-actions" role="group" aria-label="Primary actions">
             <a class="button primary" href="#toolkit">Start with a tool</a>
             <a class="button secondary" href="#workflows">Plan a route</a>
           </div>
@@ -106,7 +253,7 @@
           </ul>
         </div>
 
-        <div class="product-orbit" aria-label="Connected Open Access UK toolkit preview">
+        <div class="product-orbit" role="group" aria-label="Connected Open Access UK toolkit preview">
           <div class="map-column map-column-documents" aria-hidden="true">Documents</div>
           <div class="map-column map-column-routes" aria-hidden="true">Routes</div>
           <div class="map-column map-column-deadlines" aria-hidden="true">Deadlines</div>
@@ -173,7 +320,20 @@
             route, track, organise, and improve your next step.
           </p>
         </div>
-        <div class="tool-grid" data-tool-grid>
+        <div class="tool-filter">
+          <label for="tool-filter">Filter tools by need</label>
+          <input
+            id="tool-filter"
+            type="search"
+            name="tool-filter"
+            placeholder="Try: FOI, complaint, deadline"
+            autocomplete="off"
+            aria-controls="tool-grid"
+            aria-describedby="tool-filter-status"
+          />
+          <p id="tool-filter-status" class="tool-filter-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="tool-grid" id="tool-grid" data-tool-grid>
           <article class="tool-card is-active" data-tool="letters">
             <span class="tool-icon blue">▣</span>
             <h3>Letter generator</h3>
@@ -224,8 +384,8 @@
             <h3>FOI response tracker</h3>
             <p>Track FOI requests, deadlines, and escalations across public authorities.</p>
             <div class="tool-links">
-              <a href="https://foi-tracker.vercel.app">Launch tool →</a
-              ><a href="https://github.com/tarunag10/foi-tracker">GitHub</a>
+              <a href="https://github.com/tarunag10/open-access-uk/tree/main/foi-tracker">Launch tool →</a
+              ><a href="https://github.com/tarunag10/open-access-uk/tree/main/foi-tracker">GitHub</a>
             </div>
           </article>
           <article class="tool-card" data-tool="case">
@@ -234,7 +394,7 @@
             <p>Combine letters, evidence, deadlines, and journeys into one portable case file.</p>
             <div class="tool-links">
               <a href="https://case-builder.vercel.app">Launch tool →</a
-              ><a href="https://github.com/tarunag10/case-builder">GitHub</a>
+              ><a href="https://github.com/tarunag10/open-access-uk/tree/main/case-builder">GitHub</a>
             </div>
           </article>
         </div>
@@ -248,26 +408,26 @@
             A clear route, with the right tools at each step.
           </p>
         </div>
-        <div class="workflow-board" aria-label="Workflow examples">
+        <div class="workflow-board" role="group" aria-label="Workflow examples">
           <button
             class="workflow-card is-selected"
             type="button"
             data-workflow="information"
             aria-pressed="true"
           >
-            <span>01</span>
+            <span class="workflow-index">01</span>
             <strong>Get information</strong>
-            <p>Create a request, attach the right details, send it, and follow up.</p>
+            <span class="workflow-summary">Create a request, attach the right details, send it, and follow up.</span>
           </button>
           <button class="workflow-card" type="button" data-workflow="forms" aria-pressed="false">
-            <span>02</span>
+            <span class="workflow-index">02</span>
             <strong>Fix an inaccessible form</strong>
-            <p>Check a form, find issues, suggest improvements, export and share.</p>
+            <span class="workflow-summary">Check a form, find issues, suggest improvements, export and share.</span>
           </button>
           <button class="workflow-card" type="button" data-workflow="escalate" aria-pressed="false">
-            <span>03</span>
+            <span class="workflow-index">03</span>
             <strong>Escalate a case</strong>
-            <p>Map the right escalation route and keep a clear record of your case.</p>
+            <span class="workflow-summary">Map the right escalation route and keep a clear record of your case.</span>
           </button>
           <button
             class="workflow-card"
@@ -275,9 +435,9 @@
             data-workflow="contribute"
             aria-pressed="false"
           >
-            <span>04</span>
+            <span class="workflow-index">04</span>
             <strong>Build or contribute</strong>
-            <p>Use the parent repo, issues, and contributor docs to support the project.</p>
+            <span class="workflow-summary">Use the parent repo, issues, and contributor docs to support the project.</span>
           </button>
         </div>
         <article class="workflow-detail" id="workflow-detail" aria-live="polite">
@@ -310,7 +470,7 @@
               <li>Community-driven</li>
             </ul>
           </div>
-          <div class="code-window" aria-label="Design token preview">
+          <div class="code-window" role="group" aria-label="Design token preview">
             <div class="window-bar"><span></span><span></span><span></span></div>
             <pre><code>:root {
   --canvas: #ffffff;
@@ -357,7 +517,7 @@
               >View the suite on GitHub</a
             >
           </div>
-          <div class="repo-window" aria-label="GitHub repository preview">
+          <div class="repo-window" role="group" aria-label="GitHub repository preview">
             <div class="repo-window-head">
               <span aria-hidden="true">●</span>
               <strong>open-access-uk</strong>
@@ -376,8 +536,8 @@
               >legal-templates <em>Public</em></a
             >
             <a href="https://github.com/tarunag10/design-system">design-system <em>Public</em></a>
-            <a href="https://github.com/tarunag10/foi-tracker">foi-tracker <em>Public</em></a>
-            <a href="https://github.com/tarunag10/case-builder">case-builder <em>Public</em></a>
+            <a href="https://github.com/tarunag10/open-access-uk/tree/main/foi-tracker">foi-tracker <em>Public</em></a>
+            <a href="https://github.com/tarunag10/open-access-uk/tree/main/case-builder">case-builder <em>Public</em></a>
           </div>
         </div>
       </section>
@@ -478,7 +638,7 @@
             </p>
           </article>
         </div>
-        <div id="privacy-centre" class="privacy-centre" aria-label="My local data"></div>
+        <div id="privacy-centre" class="privacy-centre" role="region" aria-label="My local data"></div>
       </section>
     </main>
 

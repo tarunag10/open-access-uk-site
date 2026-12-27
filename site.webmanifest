@@ -1,10 +1,33 @@
 {
+  "id": "/",
   "name": "Open Access UK",
   "short_name": "Open Access UK",
-  "description": "Open-source tools for fairer public services.",
+  "description": "Local-first open-source tools for letters, access requests, complaints, evidence, deadlines, and public-service routes.",
+  "lang": "en-GB",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#03070c",
-  "theme_color": "#03070c",
-  "icons": []
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
